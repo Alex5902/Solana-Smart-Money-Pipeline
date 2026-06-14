@@ -1,0 +1,28 @@
+[
+  {
+    "description": "Synthetic account balance change without explicit transfer evidence",
+    "type": "UNKNOWN",
+    "source": "UNKNOWN",
+    "fee": 5000,
+    "feePayer": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+    "signature": "fixture-ambiguous-balance-signature",
+    "slot": 250000005,
+    "timestamp": 1700000400,
+    "nativeTransfers": [],
+    "tokenTransfers": [],
+    "accountData": [
+      {
+        "account": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+        "nativeBalanceChange": -123456,
+        "tokenBalanceChanges": []
+      }
+    ],
+    "instructions": [
+      {
+        "programId": "ComputeBudget111111111111111111111111111111",
+        "accounts": [],
+        "data": "fixture-compute-budget"
+      }
+    ]
+  }
+]

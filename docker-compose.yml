@@ -1,0 +1,64 @@
+services:
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    build:
+      context: .
+    init: true
+    restart: unless-stopped
+    depends_on:
+      redis:
+        condition: service_started
+    environment:
+      SERVICE: api
+      PORT: "8000"
+      ENVIRONMENT: ${ENVIRONMENT:-development}
+      REDIS_URL: redis://redis:6379/0
+      HELIUS_WEBHOOK_SECRET: ${HELIUS_WEBHOOK_SECRET:?Set HELIUS_WEBHOOK_SECRET in .env}
+      MODEL_PATH: /app/models/anomaly_forest.joblib
+      MAX_WEBHOOK_BYTES: ${MAX_WEBHOOK_BYTES:-2000000}
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=2)"
+      interval: 10s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+
+  dashboard:
+    build:
+      context: .
+    init: true
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_started
+    environment:
+      SERVICE: dashboard
+      PORT: "8501"
+      BACKEND_URL: http://api:8000
+      DASHBOARD_REFRESH_SECONDS: ${DASHBOARD_REFRESH_SECONDS:-5}
+      RADAR_LIMIT: ${RADAR_LIMIT:-150}
+      BACKEND_TIMEOUT_SECONDS: ${BACKEND_TIMEOUT_SECONDS:-4}
+    ports:
+      - "8501:8501"
+
+volumes:
+  redis-data:

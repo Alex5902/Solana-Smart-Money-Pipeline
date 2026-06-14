@@ -1,0 +1,34 @@
+{
+  "labels": [
+    {
+      "address": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+      "label": "Jupiter Aggregator v6",
+      "category": "dex_aggregator"
+    },
+    {
+      "address": "11111111111111111111111111111111",
+      "label": "System Program",
+      "category": "system_program"
+    },
+    {
+      "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "label": "Token Program",
+      "category": "token_program"
+    },
+    {
+      "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+      "label": "Associated Token Account Program",
+      "category": "token_program"
+    },
+    {
+      "address": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+      "label": "Memo Program",
+      "category": "utility_program"
+    },
+    {
+      "address": "ComputeBudget111111111111111111111111111111",
+      "label": "Compute Budget Program",
+      "category": "compute_budget_program"
+    }
+  ]
+}

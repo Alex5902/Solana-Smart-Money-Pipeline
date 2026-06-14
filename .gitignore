@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+models/*.joblib
+tests/fixtures/helius/private/
+private_fixtures/
+reports/private_fixture_report.md
+reports/rule_calibration.csv

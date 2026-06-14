@@ -1,0 +1,70 @@
+[
+  {
+    "description": "Synthetic SPL token transfer fixture",
+    "type": "TRANSFER",
+    "source": "SOLANA_PROGRAM_LIBRARY",
+    "fee": 5000,
+    "feePayer": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+    "signature": "fixture-token-transfer-signature",
+    "slot": 250000002,
+    "timestamp": 1700000100,
+    "nativeTransfers": [],
+    "tokenTransfers": [
+      {
+        "fromTokenAccount": "GgBaCs3NCBuZN12kCJgAW63ydqohFkHEdfdEXBPzLHq",
+        "toTokenAccount": "LbUiWL3xVV8hTFYBVdbTNrpDo41NKS6o3LHHuDzjfcY",
+        "fromUserAccount": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+        "toUserAccount": "8qbHbw2BbbTHBW1sbeqakYXVKRQM8Ne7pLK7m6CVfeR",
+        "tokenAmount": 125.5,
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6iB7iGCRWJg8mYQ",
+        "symbol": "BONK",
+        "rawTokenAmount": {
+          "tokenAmount": "125500000",
+          "decimals": 6
+        }
+      }
+    ],
+    "accountData": [
+      {
+        "account": "GgBaCs3NCBuZN12kCJgAW63ydqohFkHEdfdEXBPzLHq",
+        "nativeBalanceChange": 0,
+        "tokenBalanceChanges": [
+          {
+            "userAccount": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+            "tokenAccount": "GgBaCs3NCBuZN12kCJgAW63ydqohFkHEdfdEXBPzLHq",
+            "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6iB7iGCRWJg8mYQ",
+            "rawTokenAmount": {
+              "tokenAmount": "-125500000",
+              "decimals": 6
+            }
+          }
+        ]
+      },
+      {
+        "account": "LbUiWL3xVV8hTFYBVdbTNrpDo41NKS6o3LHHuDzjfcY",
+        "nativeBalanceChange": 0,
+        "tokenBalanceChanges": [
+          {
+            "userAccount": "8qbHbw2BbbTHBW1sbeqakYXVKRQM8Ne7pLK7m6CVfeR",
+            "tokenAccount": "LbUiWL3xVV8hTFYBVdbTNrpDo41NKS6o3LHHuDzjfcY",
+            "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6iB7iGCRWJg8mYQ",
+            "rawTokenAmount": {
+              "tokenAmount": "125500000",
+              "decimals": 6
+            }
+          }
+        ]
+      }
+    ],
+    "instructions": [
+      {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "accounts": [
+          "GgBaCs3NCBuZN12kCJgAW63ydqohFkHEdfdEXBPzLHq",
+          "LbUiWL3xVV8hTFYBVdbTNrpDo41NKS6o3LHHuDzjfcY"
+        ],
+        "data": "fixture-token-transfer"
+      }
+    ]
+  }
+]

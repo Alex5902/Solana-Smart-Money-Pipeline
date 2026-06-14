@@ -1,0 +1,42 @@
+[
+  {
+    "description": "Synthetic native SOL transfer fixture",
+    "type": "TRANSFER",
+    "source": "SYSTEM_PROGRAM",
+    "fee": 5000,
+    "feePayer": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+    "signature": "fixture-native-transfer-signature",
+    "slot": 250000001,
+    "timestamp": 1700000000,
+    "nativeTransfers": [
+      {
+        "fromUserAccount": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+        "toUserAccount": "8qbHbw2BbbTHBW1sbeqakYXVKRQM8Ne7pLK7m6CVfeR",
+        "amount": 2500000000
+      }
+    ],
+    "tokenTransfers": [],
+    "accountData": [
+      {
+        "account": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+        "nativeBalanceChange": -2500005000,
+        "tokenBalanceChanges": []
+      },
+      {
+        "account": "8qbHbw2BbbTHBW1sbeqakYXVKRQM8Ne7pLK7m6CVfeR",
+        "nativeBalanceChange": 2500000000,
+        "tokenBalanceChanges": []
+      }
+    ],
+    "instructions": [
+      {
+        "programId": "11111111111111111111111111111111",
+        "accounts": [
+          "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+          "8qbHbw2BbbTHBW1sbeqakYXVKRQM8Ne7pLK7m6CVfeR"
+        ],
+        "data": "fixture-system-transfer"
+      }
+    ]
+  }
+]

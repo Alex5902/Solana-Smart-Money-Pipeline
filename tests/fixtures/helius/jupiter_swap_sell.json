@@ -1,0 +1,80 @@
+[
+  {
+    "description": "Synthetic Jupiter swap from BONK into SOL",
+    "type": "SWAP",
+    "source": "JUPITER",
+    "fee": 5000,
+    "feePayer": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+    "signature": "fixture-jupiter-sell-signature",
+    "slot": 250000004,
+    "timestamp": 1700000300,
+    "nativeTransfers": [
+      {
+        "fromUserAccount": "CktRuQ2mttgRGkXJtyksdKHjUdc2C4TgDzyB98oEzy8",
+        "toUserAccount": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+        "amount": 15000000000
+      }
+    ],
+    "tokenTransfers": [
+      {
+        "fromTokenAccount": "US517G5965aydkZ46HS38QLi7UQiSojurfbQfKCELFx",
+        "toTokenAccount": "QWmroo4YnnMqYW3cnxWkFdaTxGD3P7vMSzwMHGbUzwF",
+        "fromUserAccount": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+        "toUserAccount": "CktRuQ2mttgRGkXJtyksdKHjUdc2C4TgDzyB98oEzy8",
+        "tokenAmount": 400000,
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6iB7iGCRWJg8mYQ",
+        "symbol": "BONK",
+        "rawTokenAmount": {
+          "tokenAmount": "400000000000",
+          "decimals": 6
+        }
+      }
+    ],
+    "accountData": [
+      {
+        "account": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+        "nativeBalanceChange": 14999995000,
+        "tokenBalanceChanges": []
+      },
+      {
+        "account": "US517G5965aydkZ46HS38QLi7UQiSojurfbQfKCELFx",
+        "nativeBalanceChange": 0,
+        "tokenBalanceChanges": [
+          {
+            "userAccount": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+            "tokenAccount": "US517G5965aydkZ46HS38QLi7UQiSojurfbQfKCELFx",
+            "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6iB7iGCRWJg8mYQ",
+            "rawTokenAmount": {
+              "tokenAmount": "-400000000000",
+              "decimals": 6
+            }
+          }
+        ]
+      }
+    ],
+    "instructions": [
+      {
+        "programId": "ComputeBudget111111111111111111111111111111",
+        "accounts": [],
+        "data": "fixture-compute-budget"
+      },
+      {
+        "programId": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+        "accounts": [
+          "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+          "CktRuQ2mttgRGkXJtyksdKHjUdc2C4TgDzyB98oEzy8",
+          "US517G5965aydkZ46HS38QLi7UQiSojurfbQfKCELFx"
+        ],
+        "data": "fixture-jupiter-route"
+      },
+      {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "accounts": [
+          "US517G5965aydkZ46HS38QLi7UQiSojurfbQfKCELFx",
+          "QWmroo4YnnMqYW3cnxWkFdaTxGD3P7vMSzwMHGbUzwF"
+        ],
+        "data": "fixture-token-settlement"
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+redis>=5,<9
+scikit-learn>=1.5,<2
+numpy>=1.26,<3
+streamlit>=1.41,<2
+streamlit-autorefresh>=1.0.1,<2
+pandas
+altair
+pydantic>=2.10,<3
+pydantic-settings>=2.7,<3
+joblib>=1.4,<2
+base58==2.1.1
